@@ -1,0 +1,27 @@
+# Archivos generados por Unity (NO subir)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Archivos temporales
+*.autosave
+*.tmp
+
+# Configuraciones de IDE
+.vs/
+.vscode/
+*.sln
+*.csproj
+*.userprefs
+
+# Binarios grandes (opcional)
+*.a
+*.so
+*.dll
+
+# Archivos comprimidos (opcional)
+*.zip
